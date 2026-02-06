@@ -1,0 +1,45 @@
+#input{
+    width: 200px;
+    height: 30px;
+    font-size: 16px;
+    border-radius: 20px;
+    padding: 5px 15px;
+    border: 1px solid #ccc;
+}
+
+#container{
+    margin-top: 100px;
+    text-align: center;
+}
+
+#submit-button{
+    width: 100px;
+    height: 30px;
+    font-size: 15px;
+    border-radius: 15px;
+    margin-top: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#output{
+    margin-top: 100px;
+    font-size: 50px;
+}
+
+#speedcard{
+    display: flex;
+    align-items: center;
+    margin-left: 44%;
+}
+
+.speed{
+    height: 30px;
+    width: 30px;
+}
+
+#speed-display{
+    margin: 20px 10px;
+}
